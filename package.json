@@ -1,0 +1,29 @@
+{
+    "name": "git-user-status",
+    "displayName": "Git User Status",
+    "description": "Shows the current git user.name in the status bar for the open workspace folder.",
+    "version": "0.0.1",
+    "publisher": "yourname",
+    "engines": { "vscode": "^1.70.0" },
+    "activationEvents": ["*"],
+    "main": "./out/extension.js",
+    "contributes": {
+      "commands": [
+        {
+          "command": "gitUserStatus.refresh",
+          "title": "Refresh Git User Status"
+        }
+      ]
+    },
+    "scripts": {
+      "compile": "tsc -p ./",
+      "watch": "tsc -watch -p ./",
+      "vscode:prepublish": "npm run compile"
+    },
+    "devDependencies": {
+      "typescript": "^5.0.0",
+      "@types/node": "^20.0.0",
+      "@types/vscode": "^1.70.0"
+    }
+  }
+  
