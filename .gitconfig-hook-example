@@ -1,0 +1,9 @@
+# To set up a global git hooks directory (applies to ALL repos):
+# Run this command once:
+#   git config --global core.hooksPath ~/.git-hooks
+#
+# Then copy scripts/check-git-config.js to ~/.git-hooks/pre-commit
+# (or create a symlink)
+#
+# This way you don't need to install the hook in each repository.
+

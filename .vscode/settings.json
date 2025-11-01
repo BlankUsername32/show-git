@@ -1,0 +1,10 @@
+{
+  "git.enableSmartCommit": false,
+  "git.confirmSync": false,
+  // Note: VS Code settings.json cannot intercept git commits
+  // You need to install the git hook using:
+  // 1. Extension command: "Git User Status: Install Git Pre-commit Hook"
+  // 2. Or run: npm run install-hook
+  // 3. Or manually: copy scripts/check-git-config.js to .git/hooks/pre-commit
+}
+

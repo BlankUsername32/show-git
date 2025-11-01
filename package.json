@@ -12,13 +12,19 @@
         {
           "command": "gitUserStatus.refresh",
           "title": "Refresh Git User Status"
+        },
+        {
+          "command": "gitUserStatus.installHook",
+          "title": "Install Git Pre-commit Hook",
+          "category": "Git User Status"
         }
       ]
     },
     "scripts": {
       "compile": "tsc -p ./",
       "watch": "tsc -watch -p ./",
-      "vscode:prepublish": "npm run compile"
+      "vscode:prepublish": "npm run compile",
+      "install-hook": "node scripts/setup-git-hook.js"
     },
     "devDependencies": {
       "typescript": "^5.0.0",
